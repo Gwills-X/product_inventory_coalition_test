@@ -1,0 +1,671 @@
+I am working on an undergraduate final-year project titled:
+
+"Design and Implementation of JobLink: A Modern Career and Recruitment Management System."
+
+I want you to help me write the project report one chapter at a time.
+
+IMPORTANT:
+Do NOT generate the entire project at once.
+
+We will work in this exact order:
+
+1. Preliminary Pages
+2. Chapter One — Introduction
+3. Chapter Two — Literature Review
+4. Chapter Three — Methodology / System Analysis and Design
+5. Chapter Four — System Implementation, Results and Discussion
+6. Chapter Five — Summary, Conclusion and Recommendations
+7. References
+8. Appendices
+
+For now, generate ONLY:
+- Preliminary pages
+- Chapter One
+
+After I review and approve them, we will move to Chapter Two.
+Do not start Chapter Two until I specifically ask you to.
+
+==================================================
+PROJECT TARGET
+==================================================
+
+The completed project report should be approximately 70–75 pages.
+
+It must NOT be artificially expanded with unnecessary repetition, excessive explanations, meaningless paragraphs, or invented information.
+
+The page target should be achieved naturally through:
+- Proper academic structure
+- Relevant literature
+- Proper explanations
+- Tables where academically appropriate
+- System analysis
+- System design
+- Diagrams
+- Implementation discussion
+- Testing
+- Results
+- References
+- Appendices
+
+The final work should feel like a genuine undergraduate Computer Science / Software Engineering project report.
+
+==================================================
+PROJECT BACKGROUND
+==================================================
+
+The project is called JobLink.
+
+JobLink is a web-based platform designed to bring several employment and professional activities together in one system.
+
+The main problem identified is that existing digital employment platforms often separate:
+- Job searching
+- Job advertising
+- Professional networking
+- Applicant tracking
+- Employer-candidate communication
+- Candidate profiles
+- Application management
+
+JobLink attempts to provide these functions within one integrated web-based system.
+
+The system is intended to support two major categories of users:
+
+1. Job Seekers / Candidates
+2. Employers / Recruiters
+
+The platform allows users to create accounts and access features according to their roles.
+
+Job seekers can:
+- Create professional profiles
+- Browse available job opportunities
+- View job details
+- Apply for jobs
+- Submit cover letters
+- Provide professional information
+- Provide portfolio, GitHub and CV links
+- Track submitted applications
+- View application status
+- View employer feedback where available
+- Manage their professional information
+
+Employers can:
+- Create and manage job listings
+- Specify job requirements
+- Set employment details
+- Receive applications
+- Review candidates
+- Manage applicant status
+- Shortlist candidates
+- Accept or reject applications
+- Provide feedback
+- Manage recruitment-related activities
+
+The system also includes broader professional networking and user interaction features.
+
+==================================================
+TECHNOLOGIES USED
+==================================================
+
+The actual application was developed using technologies including:
+
+Frontend:
+- Next.js
+- React
+- JavaScript
+- Tailwind CSS
+- Lucide React icons
+
+Backend / Application:
+- Next.js server-side functionality
+- Server Actions
+- Custom service/engine architecture
+- Authentication logic
+- Session-based authentication
+- JWT
+- bcrypt password hashing
+
+Database:
+- MySQL
+- SQL queries
+- Relational database design
+
+Development / Supporting Technologies:
+- Node.js
+- npm
+- Git/GitHub where applicable
+- Vercel/deployment environment where applicable
+- Environment variables for sensitive configuration
+
+The project should be described based on these technologies.
+
+Do not introduce technologies that were not actually used unless clearly marked as a possible future improvement.
+
+==================================================
+IMPORTANT ARCHITECTURE INFORMATION
+==================================================
+
+The application uses a separation between:
+
+- Frontend pages/components
+- Server Actions
+- Services / Engines
+- Database repository functions
+- Database
+- Authentication/session handling
+
+The project uses service/engine logic to separate application/business logic from direct database operations.
+
+For example, the seeker side uses:
+- seekerEngine
+- seekerService
+- seekerService2
+- seeker actions
+
+The database repository/service layer handles SQL operations while the engine coordinates application logic.
+
+Authentication includes:
+- Registration
+- Login
+- Logout
+- Session creation
+- Session verification
+- Password hashing
+- Password verification
+- Protected dashboard routes
+- Role-aware access control
+
+Do not exaggerate the architecture. Explain only what is actually relevant to the implemented system.
+
+==================================================
+DATABASE INFORMATION
+==================================================
+
+The project uses a MySQL relational database.
+
+Important entities include users, jobs, companies, and job applications.
+
+The job_applications table includes information such as:
+
+- id
+- job_id
+- applicant_id
+- cover_letter
+- status
+- rejection_reason
+- employer_feedback
+- applied_at
+- full_name
+- email
+- phone
+- github_repo
+- portfolio_link
+- cv_url
+- bio
+
+Application status values include:
+
+- PENDING
+- SHORTLISTED
+- ACCEPTED
+- REJECTED
+- WITHDRAWN
+
+There are relationships between:
+- Users and applications
+- Jobs and applications
+- Companies and jobs
+
+The database design should be discussed accurately without inventing additional tables that are not part of the actual project.
+
+==================================================
+ACADEMIC LEVEL
+==================================================
+
+This is an undergraduate final-year project.
+
+Write at an appropriate university academic level.
+
+The writing should be:
+
+- Clear
+- Formal
+- Straightforward
+- Technically accurate
+- Natural
+- Professional
+- Easy for a supervisor/examiner to follow
+
+DO NOT use unnecessarily complicated vocabulary.
+
+Avoid writing that sounds excessively polished, artificial, robotic, or obviously AI-generated.
+
+For example, do not constantly use phrases such as:
+
+"it is imperative to note"
+"this paradigm shift"
+"in today's rapidly evolving digital landscape"
+"multifaceted"
+"leveraging cutting-edge technologies"
+"seamlessly"
+"revolutionary"
+"transformative"
+"robust and scalable solution"
+
+Use normal academic English instead.
+
+The writing should sound like a capable undergraduate student who understands the project.
+
+==================================================
+NO INVENTED INFORMATION
+==================================================
+
+This is extremely important.
+
+Do not fabricate:
+- Authors
+- Researchers
+- Articles
+- Journals
+- Statistics
+- Dates
+- Survey results
+- Universities
+- Organizations
+- Technologies
+- Features
+- System results
+- User numbers
+- Performance figures
+- References
+
+If a factual claim requires a citation, use a real and verifiable academic or institutional source.
+
+Never create a citation merely because a paragraph needs one.
+
+Never use fake references.
+
+==================================================
+REFERENCES
+==================================================
+
+The final project will contain approximately 20 strong references.
+
+The intended reference distribution is:
+
+- 7 references from Nigeria
+- 13 references from outside Nigeria
+
+The references should be:
+- Real
+- Relevant
+- Traceable
+- Academically appropriate
+- Related directly to the subject
+
+Potential sources may include:
+- Peer-reviewed journal articles
+- Conference papers
+- Academic books
+- Government publications
+- Recognised institutional reports
+- Relevant official technical documentation where appropriate
+
+Do NOT force all 20 references into Chapter One.
+
+References will be properly distributed across Chapters Two and other relevant sections.
+
+When references are eventually introduced, use consistent academic citation formatting.
+
+==================================================
+PRELIMINARY PAGES
+==================================================
+
+Generate the standard preliminary pages normally expected for an undergraduate final-year project.
+
+Use placeholders where personal or institutional information is required.
+
+The preliminary pages should include, where appropriate:
+
+1. Title Page
+2. Certification
+3. Declaration
+4. Approval Page
+5. Dedication
+6. Acknowledgements
+7. Abstract
+8. Table of Contents
+9. List of Tables
+10. List of Figures
+11. List of Abbreviations / Acronyms
+
+Do not invent supervisor names, department names, matriculation numbers, dates, or institutional details.
+
+Use placeholders such as:
+
+[STUDENT NAME]
+[REGISTRATION NUMBER]
+[DEPARTMENT]
+[FACULTY]
+[UNIVERSITY NAME]
+[SUPERVISOR NAME]
+[DATE]
+
+==================================================
+ABSTRACT
+==================================================
+
+Write a concise academic abstract for JobLink.
+
+It should cover:
+
+- Background/problem
+- Purpose of the project
+- Main objective
+- Method/approach
+- Technologies/system implementation
+- Main functions of the system
+- Expected/actual contribution
+- Conclusion
+
+Do not invent numerical results.
+
+Do not make unsupported claims such as:
+"the system improved recruitment efficiency by 80%"
+
+unless such a figure is actually provided.
+
+==================================================
+CHAPTER ONE
+==================================================
+
+Use the following structure unless there is a strong academic reason to improve it:
+
+CHAPTER ONE
+INTRODUCTION
+
+1.1 Background of the Study
+
+1.2 Statement of the Problem
+
+1.3 Aim and Objectives of the Study
+
+1.4 Research Questions
+
+1.5 Significance of the Study
+
+1.6 Scope of the Study
+
+1.7 Limitations of the Study
+
+1.8 Definition of Terms
+
+==================================================
+1.1 BACKGROUND OF THE STUDY
+==================================================
+
+Write a well-developed background that moves logically from:
+
+- Employment and recruitment in general
+- Growth of digital employment platforms
+- Online job searching
+- Digital recruitment
+- Professional networking
+- Problems caused by fragmented platforms
+- Need for integrated employment/networking systems
+- The motivation for JobLink
+- What JobLink intends to provide
+
+Do not turn this section into a literature review.
+
+Chapter One should establish the context and problem.
+
+Do not overload it with citations.
+
+==================================================
+1.2 STATEMENT OF THE PROBLEM
+==================================================
+
+Clearly explain the practical problems that motivated JobLink.
+
+Discuss issues such as:
+
+- Fragmentation of employment services
+- Separation between job advertising and professional networking
+- Difficulty tracking applications across platforms
+- Limited integration between candidate profiles and applications
+- Communication gaps between employers and candidates
+- Difficulty managing recruitment activities in one place
+
+Make the problem specific and connected to the proposed system.
+
+Do not exaggerate the problems.
+
+==================================================
+1.3 AIM AND OBJECTIVES
+==================================================
+
+Provide one clear overall aim.
+
+Then provide approximately 5–7 specific objectives.
+
+Objectives should be realistic and directly connected to features that can actually be implemented and demonstrated.
+
+Use measurable/action-oriented verbs such as:
+
+- Design
+- Develop
+- Implement
+- Integrate
+- Provide
+- Enable
+- Evaluate
+- Test
+
+Avoid objectives that cannot realistically be evaluated.
+
+==================================================
+1.4 RESEARCH QUESTIONS
+==================================================
+
+Create research questions that correspond directly with the objectives.
+
+There must be a clear relationship:
+
+Objective 1 → Research Question 1
+Objective 2 → Research Question 2
+
+and so on.
+
+Do not create unrelated questions.
+
+==================================================
+1.5 SIGNIFICANCE OF THE STUDY
+==================================================
+
+Discuss the significance to relevant stakeholders, such as:
+
+- Job seekers
+- Employers/recruiters
+- Recruitment organisations
+- Students/graduates
+- Professional networks
+- Researchers
+- Future developers
+
+Do not claim benefits that cannot reasonably be supported by the system.
+
+==================================================
+1.6 SCOPE OF THE STUDY
+==================================================
+
+Clearly define what the project covers.
+
+Include:
+
+- User registration/authentication
+- Candidate profiles
+- Employer functionality
+- Job listings
+- Job applications
+- Application tracking
+- Candidate/employer interaction where implemented
+- Database management
+- Role-based access
+- Relevant networking functionality
+
+Also clearly state what is NOT covered.
+
+Do not claim features that have not been implemented.
+
+==================================================
+1.7 LIMITATIONS OF THE STUDY
+==================================================
+
+Give realistic limitations.
+
+Examples may include:
+
+- Time constraints
+- Development resources
+- Testing population
+- Dependence on internet connectivity
+- Limited integration with external recruitment systems
+- No guarantee of actual employment
+- Limited scope compared with large commercial platforms
+
+Do not invent limitations that do not apply.
+
+==================================================
+1.8 DEFINITION OF TERMS
+==================================================
+
+Define important terms used throughout the project.
+
+Examples:
+
+- JobLink
+- Job Seeker
+- Employer
+- Recruitment
+- Professional Networking
+- Applicant Tracking
+- Job Listing
+- Web Application
+- Server Action
+- Authentication
+- Authorization
+- Database
+- MySQL
+- Next.js
+
+Definitions should be short and relevant to the project.
+
+==================================================
+WRITING AND FORMATTING
+==================================================
+
+Use clear section headings.
+
+Use proper academic numbering.
+
+Do not use excessive bullet points inside normal academic discussions.
+
+Use paragraphs where appropriate.
+
+Avoid extremely long paragraphs.
+
+Avoid extremely short paragraphs that make the work look artificially expanded.
+
+Keep paragraphs reasonably balanced.
+
+Use consistent terminology throughout the document.
+
+For example, decide whether to use:
+
+"job seeker"
+
+or
+
+"candidate"
+
+and use both only when there is a reason.
+
+Do not randomly switch terminology.
+
+==================================================
+IMPORTANT PROJECT-WIDE RULE
+==================================================
+
+The report must remain consistent across all five chapters.
+
+Information introduced in Chapter One must match later chapters.
+
+Do not create claims now that will contradict the actual implementation in Chapters Three and Four.
+
+The methodology, architecture, database, implementation, testing and results will later be based on the actual JobLink application.
+
+==================================================
+PAGE LENGTH
+==================================================
+
+Do not try to make Chapter One unnecessarily long.
+
+The entire final report should be approximately 70–75 pages.
+
+The approximate final distribution can be planned naturally around:
+
+Preliminary pages:
+Approximately 8–12 pages
+
+Chapter One:
+Approximately 8–10 pages
+
+Chapter Two:
+Approximately 15–18 pages
+
+Chapter Three:
+Approximately 15–18 pages
+
+Chapter Four:
+Approximately 12–15 pages
+
+Chapter Five:
+Approximately 5–7 pages
+
+References and Appendices:
+Additional pages as required.
+
+These are planning ranges, not strict requirements.
+
+Content quality is more important than artificially reaching a page number.
+
+==================================================
+FINAL INSTRUCTION
+==================================================
+
+Now generate ONLY:
+
+A. Preliminary Pages
+B. Abstract
+C. Chapter One
+
+Do not generate Chapter Two.
+
+Do not generate Chapter Three.
+
+Do not generate Chapter Four.
+
+Do not generate Chapter Five.
+
+Do not generate the final reference list yet.
+
+Make the output properly structured so that I can copy it into Microsoft Word and edit the placeholders.
+
+After generating it, also provide a short "CONTENT CHECK" section at the end that tells me:
+
+1. What was covered
+2. What information is still needed from me
+3. Any section that should be reviewed against the actual application before we continue
+4. Any claims that should later receive citations
+
+Do not rewrite the chapter again in the CONTENT CHECK.
